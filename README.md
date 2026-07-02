@@ -78,3 +78,9 @@ misinterpreted claims. Buildable may update reports when better evidence is
 provided. Corrections preserve the framework version and update history.
 
 Contact: via [buildable.report](https://buildable.report).
+
+## Authorship and maintenance
+
+This project was created by [Lucio Amorim](https://linkedin.com/in/lucioamorim).
+
+When reusing, redistributing, or citing this work, keep the attribution credits and include a link to this repository.
